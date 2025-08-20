@@ -1,4 +1,4 @@
-# Photoshop & Illustrator Export v2.0
+# Substance Painter Photoshop & Illustrator Export v2.0
 
 A powerful plugin for Adobe Substance 3D Painter that creates a seamless bridge to Adobe Creative Cloud (Photoshop & Illustrator), allowing you to export texture channels as PSD or AI files and edit them directly with live updates back to Substance Painter.
 
