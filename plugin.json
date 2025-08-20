@@ -1,0 +1,24 @@
+{
+    "name": "Photoshop & Illustrator Export",
+    "version": "2.0.0",
+    "description": "A seamless bridge between Substance Painter and Adobe Creative Cloud (Photoshop & Illustrator) for texture channel editing",
+    "author": "Photoshop & Illustrator Export Team",
+    "url": "https://github.com/your-repo/photoshop-illustrator-export",
+    "license": "MIT",
+    "tags": ["texture", "photoshop", "illustrator", "export", "editing", "workflow", "vector", "raster"],
+    "substance_painter_version": "2020.1.0",
+    "python_version": "3.7",
+    "platforms": ["windows", "macos", "linux"],
+    "main_file": "__init__.py",
+    "settings": {
+        "auto_detect_photoshop": true,
+        "photoshop_path": "",
+        "auto_detect_illustrator": true,
+        "illustrator_path": "",
+        "export_app": "photoshop",
+        "default_save_location": "~/Desktop",
+        "psd_width": 1024,
+        "psd_height": 1024,
+        "link_dimensions": true
+    }
+}
